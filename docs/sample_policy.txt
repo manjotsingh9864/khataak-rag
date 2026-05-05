@@ -1,0 +1,23 @@
+KHATAAK COMPANY — HR POLICY DOCUMENT
+
+LEAVE POLICY
+Employees are entitled to 18 days of paid annual leave per calendar year.
+Leave accrues at 1.5 days per month. Leave must be applied 3 days in advance
+via the HR portal. Maximum carry-forward is 10 days. Sick leave is 8 days
+separate from annual leave and requires a medical certificate after 2 days.
+
+EXPENSE POLICY
+All business expenses must be submitted within 30 days. Receipts required
+for amounts above Rs. 500. Manager approval needed for amounts above Rs. 5000.
+Reimbursements are processed in the next payroll cycle.
+
+IT SUPPORT POLICY
+Raise IT tickets via helpdesk.khataak.in or email it@khataak.in.
+Priority 1 (system down): response within 1 hour.
+Priority 2 (partial issue): response within 4 hours.
+Priority 3 (general): response within 1 business day.
+
+DATA PRIVACY POLICY
+All customer data is confidential. Do not share data with third parties
+without written approval. Data breaches must be reported to the DPO within
+24 hours. Annual GDPR/privacy training is mandatory for all employees.
